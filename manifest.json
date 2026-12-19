@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "TabShelf 标签架",
+  "version": "0.5.1",
+  "description": "一键收起杂乱的标签页，需要时再打开。只存在本机，不上传。",
+  "permissions": ["tabs", "storage"],
+  "action": {
+    "default_title": "TabShelf 标签架",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
